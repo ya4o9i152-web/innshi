@@ -8,7 +8,7 @@ import Link from 'next/link'
 type Level = 'green' | 'yellow' | 'red' | null
 type LevelMap = Record<string, Level>
 
-const LEVELS: { value: Level; label: string; color: string; bg: string; dot: string }[] = [
+const LEVELS: { value: Exclude<Level, null>; label: string; color: string; bg: string; dot: string }[] = [
   { value: 'green', label: '理解できた', color: 'text-emerald-600', bg: 'bg-emerald-50 border-emerald-200', dot: 'bg-emerald-500' },
   { value: 'yellow', label: '要復習', color: 'text-amber-600', bg: 'bg-amber-50 border-amber-200', dot: 'bg-amber-400' },
   { value: 'red', label: '苦手', color: 'text-red-600', bg: 'bg-red-50 border-red-200', dot: 'bg-red-500' },
